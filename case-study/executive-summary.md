@@ -1,13 +1,13 @@
-# Protecting $340K in Enterprise Recurring Revenue Through Strategic Renewal Management
+# Protecting $4.08M in Annualized Enterprise Recurring Revenue Through Strategic Renewal Management
 
 ## Executive summary
-When I assumed responsibility for a large federal enterprise account, I identified a significant renewal risk involving 200 circuits representing approximately **$340,000 in annual recurring revenue (ARR)**—the customer's annual billing at that time. Fifty circuits were already out of term, while the customer had paused renewals because of concerns that renewing would restart a 36-month commitment and create renewed early termination fee (ETF) exposure.
+When I assumed responsibility for a large federal enterprise account, I identified a significant renewal risk involving 200 circuits representing approximately **$340,000 in monthly recurring revenue (MRR)**—the customer's monthly billing at that time, equivalent to $4.08 million in annualized recurring revenue (ARR). Fifty circuits were already out of term, while the customer had paused renewals because of concerns that renewing would restart a 36-month commitment and create renewed early termination fee (ETF) exposure.
 
 I developed a retention strategy that addressed the customer's contractual concerns while protecting recurring revenue. By reviewing the governing agreement, collaborating with the Account Director, Legal, and Offer Management, and securing approval for clarifying language in Renewal Order Forms, I helped restore the customer's willingness to renew.
 
 The customer signed the revised Renewal Order Forms, enabling eligible circuits to enter a monthly auto-renewal process following migration where required.
 
-**Business outcome: approximately $340,000 in existing annual recurring revenue formally recognized as gross revenue retention (GRR).**
+**Business outcome: approximately $340,000 in existing MRR protected, equivalent to $4.08 million in annualized recurring revenue.**
 
 ## 1. Business challenge
 The account consisted of approximately 200 circuits with renewal dates distributed throughout the year. At the time of transition, approximately 50 circuits were already out of term and required migration to a newer internet product.
@@ -57,14 +57,15 @@ The process accounted for uneven monthly renewal volumes while establishing a re
 
 | Measure | Outcome |
 |---|---:|
-| Existing annual recurring revenue | Approximately $340,000 |
+| Existing monthly recurring revenue | Approximately $340,000 |
+| Annualized recurring revenue | Approximately $4,080,000 |
 | Circuits in account | 200 |
 | Circuits out of term at account transition | 50 |
 | Out-of-term share at transition | 25% |
 | Eligible circuits ultimately enrolled in auto-renewals | All |
 | Renewal cadence | Monthly |
 
-The approximately $340,000 was formally recognized as gross revenue retention. Additional circuits sold after the renewal strategy were incremental expansion opportunities and are not included in that retention figure.
+The approximately $340,000 in MRR was recognized internally as retained recurring revenue. Additional circuits sold afterward are expansion and excluded from this figure. The $4.08 million annualized equivalent is not a guaranteed 12-month contract value. A formal GRR percentage is not calculated because the exact discount allocation and measurement period are not established.
 
 ## 7. Strategic takeaway
 This experience reinforced the importance of understanding the business reason behind renewal resistance instead of treating every delayed renewal as a transactional problem.
