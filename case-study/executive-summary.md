@@ -1,7 +1,7 @@
 # Protecting $4.08M in Annualized Enterprise Recurring Revenue Through Strategic Renewal Management
 
 ## Executive summary
-When I assumed responsibility for a large federal enterprise account, I identified a significant renewal risk involving 200 circuits representing approximately **$340,000 in monthly recurring revenue (MRR)**—the customer's monthly billing at that time, equivalent to $4.08 million in annualized recurring revenue (ARR). Fifty circuits were already out of term, while the customer had paused renewals because of concerns that renewing would restart a 36-month commitment and create renewed early termination fee (ETF) exposure.
+When I assumed responsibility for a large federal enterprise account, I identified a significant renewal risk involving 200 circuits representing approximately **$340,000 in monthly recurring revenue (MRR)** - the customer's monthly billing at that time, equivalent to $4.08 million in annualized recurring revenue (ARR). Fifty circuits were already out of term, while the customer had paused renewals because of concerns that renewing would restart a 36-month commitment and create renewed early termination fee (ETF) exposure.
 
 I developed a retention strategy that addressed the customer's contractual concerns while protecting recurring revenue. By reviewing the governing agreement, collaborating with the Account Director, Legal, and Offer Management, and securing approval for clarifying language in Renewal Order Forms, I helped restore the customer's willingness to renew.
 
