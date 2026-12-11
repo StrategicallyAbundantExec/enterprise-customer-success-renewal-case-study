@@ -10,7 +10,7 @@ This portfolio project demonstrates an enterprise customer retention strategy in
 - The account included **200 circuits**.
 - **50 circuits (25%)** were already out of term when the account was assumed.
 - Eligible circuits were ultimately enrolled in a monthly auto-renewal process after required migrations.
-- Additional circuit sales are treated separately as expansion, not included in the $340,000 GRR figure.
+- Additional circuit sales are treated separately as expansion, not included in the $340,000 ARR figure.
 
 ## Portfolio contents
 - `case-study/executive-summary.md` — concise business case and outcomes.
@@ -21,4 +21,4 @@ This portfolio project demonstrates an enterprise customer retention strategy in
 Enterprise Customer Success · Renewal Management · Gross Revenue Retention (GRR) · ARR · Churn Risk Mitigation · Contractual Analysis · Cross-functional Stakeholder Management · Commercial Judgment · Process Improvement · Excel Reporting
 
 ## Important note
-This is a sanitized, fictionalized portfolio case study. It does not contain customer-identifying information, actual contract language, circuit identifiers, internal communications, or confidential pricing/approval details. The narrative reflects a generalized professional experience; the workbook's row-level data is illustrative and synthetic.
+$340k and the scenario is real. However, this is a sanitized version. It does not contain customer-identifying information, actual contract language, circuit identifiers, internal communications, or confidential pricing/approval details. The narrative reflects a generalized professional experience; the workbook's row-level data is illustrative and synthetic.
